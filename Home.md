@@ -19,3 +19,6 @@ we can use regex to do the update, when you input --regex we will use regex mode
 and we will get the regex command from --old.   
 please check this as example.  
 `dockyard patch --file test.txt --old '\bOld\w*\b' --new 'New' --regex`
+
+you also can run dryrun before you run the actual run, the dryrun command will collect how many repositories will update.
+you can simply add --dryrun after the command.
